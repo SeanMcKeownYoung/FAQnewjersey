@@ -1,0 +1,1648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+<div style="display: none;">
+        <svg xmlns="http://www.w3.org/2000/svg">
+            <symbol id="IconNewarkStarLedger" viewBox="0 0 300 300" fill="currentColor"><path d="M0,0v300h300V0H0ZM135.57,187.42c-6.12,6.63-14.78,10.11-25.03,10.11l.06.03c-16.08,0-27.9-7.86-32.25-11.24-.11-.08-.18-.14-.22-.18-.6.32-8.29,6.54-12.07,10.61-.33.33-.71.46-1.03.32-.26-.11-.43-.39-.43-.72.32-11.35.25-20.06-1.07-33.5,0-.4.25-.71.64-.81.42-.1.82.08.99.43,3.57,7.4,8.38,14.15,14.29,20.07,8.44,8.44,19.26,12.9,31.29,12.9,6.06,0,10.89-1.5,13.61-4.22,1.85-1.85,2.69-4.08,2.69-7.07,0-6.64-6.33-10.65-23.36-14.79-16.76-4.15-26.56-8.25-31.75-13.29-4.6-4.46-7.65-9.75-7.65-21.13,0-9.17,3.26-17.44,9.18-23.31,6.22-6.17,14.96-9.43,25.24-9.43,13.58,0,22.88,6.92,26.36,9.53.58.43,1.1.82,1.21.83.69-.04,7.6-7.18,11-11.83.24-.32.56-.46.85-.36.28.1.47.39.47.75-.79,11.35-.6,21.1-.31,30.92,0,.31-.17.56-.44.64-.29.1-.72,0-1.03-.4-4.61-7.31-8.53-12.49-12.33-16.29-9.71-9.71-17.51-11.69-26.26-11.69-6.44,0-11.92,1.76-14.99,4.83-1.76,1.76-2.56,3.81-2.56,6.61,0,5.68,4.51,8.99,16.65,12.21,27.33,7.28,34.32,10.83,39.67,16.03,4.99,4.82,7.21,11.1,7.21,20.36s-3.07,17.07-8.63,23.08ZM238.04,194.81c0,.74-.15,1.19-.9,1.19v.03c-9.19-.36-15.71-.35-25.57-.32h-9.18c-17.15,0-45.85,0-55.29.15-.36,0-.49-.49-.49-.9s.13-.9.49-.9l2.57-.1c5.29-.19,6.39-.24,6.63-.47.06-.06.57-.83.57-10.11,0-11.38.1-23.78.18-34.72.07-8.44.12-15.72.12-20.89,0-19.72-.14-21.86-.72-22.44-.43-.43-3.33-.58-8.89-.72-.35,0-.47-.49-.47-.9s.12-.9.49-.9c3.29,0,8.72.07,14.47.15,5.78.08,11.75.15,15.39.15,3.14,0,8.5-.04,14.17-.07,5.71-.04,11.6-.08,15.08-.08.33,0,.36.63.36.9s-.04.9-.36.9c-6.75,0-9.5.11-9.81.42-.26.49-.57,9.71-.57,22.14,0,5.92-.03,9.06-.06,13.04-.04,6.24-.1,14.76-.1,40.12,0,11.07.13,12.71.26,12.85.11.11.39.11.67.11,7.65,0,13.74-5.11,18.18-9.56,7.43-7.43,15.53-19.85,22.21-34.08.18-.63.65-.85,1.04-.79.38.06.75.39.75,1.01-.06,3.53-.53,34.75-1.22,44.79Z"/></symbol>
+
+            <symbol id="IconTrentonTimes" viewBox="0 0 300 300" fill="currentColor"><path d="M0,0v300h300V0H0ZM147.44,146.83c0,.31-.24.53-.62.6-.4.07-.9-.07-1.01-.4-6.4-13.65-16.33-31.39-22.97-38.03-2.58-2.58-5.11-4.07-6.92-4.07-.28,0-.56,0-.67.11-.1.19-.12,2.49-.24,15.22l-.03,3.57c-.14,18.04-.31,43.67-.31,63.38,0,4.76.5,5.78.72,6,.29.28,1.35.44,11.49,1.03.32,0,.35.6.35.78,0,.47-.12,1.01-.5,1.01-19.1-.78-46.33-.58-63.38,0-.35,0-.43-.72-.43-1.01,0-.5.15-.79.43-.79,6.32-.36,11.15-.79,11.49-1.03.33-.33.88-4.08.88-12.69,0-10.53.07-21.44.15-33,.07-11.46.15-23.31.15-34.64,0-6.12,0-7.4-.11-7.51s-.21-.11-.51-.11c-2.35,0-4.74,1.29-7.51,4.07-7.58,7.58-18.29,25.65-24.5,38.81-.21.32-.67.36-1.03.25-.38-.11-.61-.35-.61-.61.62-11.61.83-27.64.99-38.25.03-2.33.06-4.4.08-6.08,0-.33.21-.75,1.21-.75,3.26.12,26.22.35,42.97.51l9.28.1c16.43.15,39.6-.28,49.35-.76,1.29,0,1.51.38,1.51,1.21.32,11.42.6,29.57.31,43.11ZM258.01,146.83c0,.31-.24.53-.62.6-.4.07-.9-.07-1.01-.4-6.4-13.65-16.33-31.4-22.97-38.03-2.58-2.58-5.11-4.07-6.92-4.07-.28,0-.56,0-.67.11-.1.19-.12,2.49-.24,15.22l-.03,3.57c-.14,18.04-.31,43.67-.31,63.38,0,4.76.5,5.78.72,6,.29.28,1.35.44,11.49,1.03.32,0,.35.6.35.78,0,.47-.12,1.01-.5,1.01-19.1-.78-46.33-.58-63.38,0-.35,0-.43-.72-.43-1.01,0-.5.15-.79.43-.79,6.32-.36,11.15-.79,11.49-1.03.33-.33.88-4.08.88-12.69,0-10.53.07-21.44.15-33,.07-11.46.15-23.31.15-34.64,0-6.12,0-7.4-.11-7.51s-.21-.11-.51-.11c-2.35,0-4.74,1.29-7.51,4.07-7.58,7.58-18.29,25.65-24.5,38.81-.21.32-.67.36-1.03.25-.38-.11-.61-.35-.61-.61.62-11.61.83-27.65.99-38.26.03-2.33.06-4.39.08-6.07,0-.33.21-.75,1.21-.75,3.26.12,26.22.35,42.97.51l9.28.1c16.43.15,39.6-.28,49.35-.76,1.29,0,1.51.38,1.51,1.21.32,11.42.6,29.57.31,43.11Z"/></symbol>
+
+            <symbol id="IconSouthJerseyTimes" viewBox="0 0 300 300" fill="currentColor"><path d="M0,0v300h300V0H0ZM137.83,187.42c-6.12,6.62-14.78,10.11-25.03,10.11l.06.03c-16.08,0-27.9-7.86-32.25-11.24-.11-.08-.18-.14-.22-.18-.6.32-8.29,6.54-12.07,10.61-.33.33-.71.46-1.03.32-.26-.11-.43-.39-.43-.72.32-11.35.25-20.06-1.07-33.5,0-.4.25-.71.64-.81.4-.1.82.08.99.43,3.57,7.4,8.38,14.15,14.29,20.07,8.44,8.44,19.26,12.9,31.29,12.9,6.06,0,10.89-1.5,13.61-4.22,1.85-1.85,2.69-4.08,2.69-7.07,0-6.64-6.33-10.65-23.36-14.79-16.76-4.15-26.56-8.25-31.75-13.29-4.6-4.46-7.65-9.75-7.65-21.12,0-9.17,3.26-17.44,9.18-23.31,6.22-6.17,14.96-9.43,25.24-9.43,13.58,0,22.88,6.92,26.36,9.53.58.43,1.1.82,1.21.83.69-.04,7.6-7.18,11-11.83.24-.32.56-.46.85-.36.28.1.47.39.47.75-.79,11.35-.6,21.1-.31,30.92,0,.31-.17.56-.44.64-.29.1-.72,0-1.03-.4-4.61-7.31-8.53-12.49-12.33-16.29-9.71-9.71-17.51-11.69-26.26-11.69-6.44,0-11.92,1.76-14.99,4.83-1.76,1.76-2.56,3.81-2.56,6.61,0,5.68,4.51,8.99,16.65,12.21,27.33,7.28,34.32,10.83,39.67,16.03,4.99,4.82,7.21,11.1,7.21,20.36s-3.07,17.07-8.62,23.08ZM240.07,104.78c-5.97.14-7.99.28-8.28.57-.31.31-.42,2.51-.42,8.43,0,9.89.03,13.68.07,17.69.04,4.65.08,9.92.08,25.88,0,13.99-2.4,21.35-9.18,28.12-8.36,8.36-19.82,11.92-38.33,11.92h-.03c-16.25.01-22.83-4.32-27.51-9.01-4.12-4.12-6.14-9.35-6.14-15.94,0-11.57,7.15-19.33,17.81-19.33,9.58,0,16.29,6.39,16.29,15.53,0,5.46-1.57,9.32-4.93,12.14-5.46,4.89-12.65,6.17-16.1,6.78-1.12.19-2.01.36-2.17.53-.07.08.04.61.61,1.18,2.28,2.28,9.25,5.44,15.44,5.44s10.54-2.07,12.68-6.32c1.56-3.1,2.26-7.33,2.26-13.35,0-9.1-.07-18.69-.14-28.85-.08-11.07-.17-22.53-.17-34.38,0-4.76,0-6.04-.42-6.46s-1.72-.57-9.5-.72c-.35,0-.47-.49-.47-.9s.12-.9.49-.9c3.25,0,8.29.03,13.62.07,6.39.04,12.99.08,18.06.08h26.36c.36,0,.49.49.49.9s-.12.9-.49.9Z"/></symbol>
+
+            <symbol id="Box" viewBox="0 0 300 300" fill="currentColor"><rect width="300" height="300"/></symbol>
+            <symbol id="AccordianCarret" viewBox="0 0 22.47 26"><path d="M2.15,26c-.73,0-1.44-.37-1.84-1.05-.61-1.02-.27-2.33.74-2.94l15.1-9.02L1.05,3.98C.03,3.38-.3,2.06.3,1.05.91.03,2.23-.3,3.24.3l18.19,10.86c.65.39,1.05,1.09,1.05,1.84s-.4,1.45-1.05,1.84L3.24,25.7c-.34.21-.72.3-1.1.3Z"/>
+            </symbol>
+            <symbol id="faqCaret" viewBox="0 0 30 30"><defs><style>.carretBound{fill:none;}</style></defs><circle class="carretBound" cx="15" cy="15" r="15"/><path d="M9.34,27.22c-.68,0-1.34-.35-1.72-.98-.57-.95-.26-2.18.69-2.74l14.09-8.41L8.31,6.68c-.95-.57-1.26-1.79-.69-2.74.57-.95,1.79-1.26,2.74-.69l16.97,10.13c.6.36.97,1.01.97,1.72s-.37,1.36-.97,1.72l-16.97,10.13c-.32.19-.67.28-1.02.28Z"/>
+            </symbol>
+            <symbol id="ICONvideo"  viewBox="0 0 50 50"><path d="M33.61,25l-14.58,8.42v-16.84l14.58,8.42ZM50,25c0,13.81-11.19,25-25,25S0,38.81,0,25,11.19,0,25,0s25,11.19,25,25ZM39.61,25l-23.58-13.61v27.23l23.58-13.61Z"/>
+            </symbol>
+            <symbol id="ICONinstrux"  viewBox="0 0 50 50"><path d="M7.32,42.68c.8.8,1.64,1.53,2.52,2.19l10.05-10.05.86.36c4.11,1.71,8.81.77,11.96-2.38,2.62-2.62,3.71-6.31,3.01-9.85l-5.92,5.92c-1.16,1.16-2.7,1.8-4.33,1.8s-3.18-.64-4.33-1.8c-2.39-2.39-2.39-6.28,0-8.67l5.92-5.92c-3.54-.7-7.23.39-9.85,3.01-3.15,3.15-4.08,7.84-2.38,11.96l.36.86-10.05,10.05c.67.87,1.39,1.72,2.19,2.52Z"/><path d="M42.68,7.32C32.91-2.44,17.08-2.44,7.32,7.32-.95,15.59-2.21,28.21,3.52,37.81l8.37-8.37c-1.66-4.94-.41-10.39,3.32-14.12,3.95-3.95,9.84-5.12,15.01-2.98l1.94.8-9.05,9.05c-1.3,1.3-1.3,3.41,0,4.71,1.26,1.26,3.45,1.26,4.71,0l9.05-9.05.8,1.94c2.14,5.16.97,11.05-2.98,15.01-3.73,3.73-9.18,4.98-14.12,3.32l-8.37,8.37c9.6,5.73,22.22,4.47,30.48-3.8,9.76-9.76,9.76-25.59,0-35.36Z"/></symbol>
+            <symbol id="Clicky" viewBox="0 0 16 16"><path d="M8,0C3.58,0,0,3.58,0,8s3.58,8,8,8,8-3.58,8-8S12.42,0,8,0ZM3.84,6.34l3.3-.48,2.66-2.02.11,8.62L3.84,6.34Z"/>
+            </symbol>
+            <symbol id="EmailSolid" viewBox="0 0 16 16"><path d="M8,0C3.58,0,0,3.58,0,8s3.58,8,8,8,8-3.58,8-8S12.42,0,8,0ZM11.78,4.73l-2.75,7.19c-.07.18-.15.32-.25.43-.1.1-.22.15-.35.15-.17,0-.3-.06-.37-.18-.08-.12-.14-.28-.21-.48l-.71-2.33c-.03-.13-.04-.23-.03-.3.01-.08.06-.15.13-.23l4.23-4.51s.03-.05.04-.08,0-.05-.03-.07c-.05-.04-.1-.04-.15,0l-4.5,4.25c-.08.07-.16.11-.24.12s-.18,0-.3-.04l-2.38-.72c-.19-.06-.34-.12-.45-.2s-.17-.2-.17-.37c0-.14.05-.25.15-.35.1-.1.24-.18.4-.24l7.21-2.76c.17-.07.32-.1.43-.1s.21.04.28.11.1.16.1.28-.03.26-.09.43Z"/></symbol>
+            <symbol id="CallSolid" viewBox="0 0 16 16"><path d="M8.26,11.71c.07.07.11.16.11.26,0,.11-.04.2-.11.27s-.16.11-.26.11-.19-.04-.26-.11-.11-.16-.11-.27c0-.1.04-.18.11-.26s.16-.11.26-.11.19.04.26.11ZM5.8,11.29h4.41v-6.59h-4.41v6.59ZM7.34,4.16h1.32c.05,0,.1-.02.13-.05s.05-.08.05-.13c0-.05-.02-.1-.05-.13s-.08-.05-.13-.05h-1.32c-.05,0-.09.02-.13.05s-.05.08-.05.13c0,.05.02.09.05.13s.08.05.13.05ZM16,8c0,4.42-3.58,8-8,8S0,12.42,0,8,3.58,0,8,0s8,3.58,8,8ZM10.87,4.38c0-.37-.11-.66-.33-.87s-.52-.32-.91-.32h-3.26c-.38,0-.68.11-.91.32s-.33.51-.33.87v7.23c0,.37.11.66.33.87s.52.32.91.32h3.26c.38,0,.68-.11.91-.32s.33-.51.33-.87v-7.23Z"/></symbol>
+            <symbol id="AppleApp" viewBox="0 0 16 16"><path d="M8,0C3.58,0,0,3.58,0,8s3.58,8,8,8,8-3.58,8-8S12.42,0,8,0ZM8.29,3.41c.33-.38.88-.68,1.34-.69.01.05.02.12.02.18,0,.47-.2.94-.49,1.27-.3.37-.82.65-1.24.65-.05,0-.09,0-.12-.01,0-.02-.02-.09-.02-.17,0-.47.24-.94.5-1.24ZM10.91,10.71c-.39.56-.8,1.12-1.42,1.12s-.78-.36-1.5-.36-.95.37-1.52.37-.96-.52-1.42-1.16c-.53-.75-.95-1.92-.95-3.02,0-1.78,1.15-2.72,2.29-2.72.6,0,1.11.4,1.49.4s.92-.42,1.61-.42c.26,0,1.2.02,1.81.91-.05.04-.99.57-.99,1.74,0,1.36,1.19,1.84,1.23,1.85,0,.03-.19.66-.63,1.3Z"/></symbol>
+            <symbol id="GoogleApp" viewBox="0 0 16 16"><path d="M8,0C3.58,0,0,3.58,0,8s3.58,8,8,8,8-3.58,8-8S12.42,0,8,0ZM5.78,4.01l4.77,2.62-1.07,1.01-3.92-3.7c.07,0,.15.02.22.06ZM5.03,11.54v-7.09c0-.09.02-.17.06-.24l4.02,3.79-4.02,3.79c-.04-.07-.06-.15-.06-.24ZM5.78,11.99c-.07.04-.15.06-.22.06l3.92-3.7,1.07,1.01-4.77,2.62ZM12.23,8.44l-1.2.66-1.17-1.11,1.17-1.11,1.2.66c.35.19.35.7,0,.89Z"/></symbol> 
+            <symbol id="ICONarrowback01"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM31.8,26.5h-10.86l3.5,3.5-2.12,2.12-7.12-7.12,7.12-7.12,2.12,2.12-3.5,3.5h10.86v3Z"/>
+            </symbol> 
+            <symbol id="ICONarrownextk01"  viewBox="0 0 50 50"><path d="M25,50c13.81,0,25-11.19,25-25S38.81,0,25,0C11.19,0,0,11.19,0,25c0,13.81,11.19,25,25,25ZM18.2,23.5h10.86s-3.5-3.5-3.5-3.5l2.12-2.12,7.12,7.12-7.13,7.12-2.12-2.12,3.5-3.5h-10.86v-3Z"/>
+            </symbol>
+            <symbol id="ICONSlock"  viewBox="0 0 50 50"><path d="M29.75,19.52h-9.5v-.63c0-2.62,2.13-4.75,4.75-4.75s4.75,2.13,4.75,4.75v.63ZM17.52,22.52h14.97v10.51h-14.97v-10.51ZM23.5,30.84h3v-6.08h-3v6.08ZM50,25c0,13.81-11.19,25-25,25S0,38.81,0,25,11.19,0,25,0s25,11.19,25,25ZM35.48,19.52h-2.73v-.63c0-4.27-3.48-7.75-7.75-7.75s-7.75,3.48-7.75,7.75v.63h-2.73v16.51h20.97v-16.51Z"/>
+            </symbol>
+            <symbol id="ICONSzoomout"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM36.65,38.78l-4.61-4.61c-2.22,1.73-4.89,2.61-7.57,2.61-3.15,0-6.31-1.2-8.71-3.6-2.33-2.33-3.61-5.42-3.61-8.71s1.28-6.38,3.61-8.71c4.8-4.8,12.61-4.8,17.41,0,2.33,2.33,3.61,5.42,3.61,8.71,0,2.78-.93,5.42-2.62,7.57l4.61,4.61-2.12,2.12ZM31.05,17.89c-1.82-1.81-4.2-2.72-6.58-2.72s-4.77.91-6.58,2.72c-3.63,3.63-3.63,9.54,0,13.17s9.54,3.63,13.17,0,3.63-9.54,0-13.17ZM29.91,25.98h-10.89v-3h10.89v3Z"/>
+            </symbol>
+            <symbol id="ICONSzoomin"  viewBox="0 0 50 50"><path d="M31.05,17.89c-1.82-1.81-4.2-2.72-6.58-2.72s-4.77.91-6.58,2.72c-3.63,3.63-3.63,9.54,0,13.17s9.54,3.63,13.17,0,3.63-9.54,0-13.17ZM29.91,25.98h-3.95v3.95h-3v-3.95h-3.95v-3h3.95v-3.95h3v3.95h3.95v3ZM25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM36.65,38.78l-4.61-4.61c-2.22,1.73-4.89,2.61-7.57,2.61-3.15,0-6.31-1.2-8.71-3.6-2.33-2.33-3.61-5.42-3.61-8.71s1.28-6.38,3.61-8.71c4.8-4.8,12.61-4.8,17.41,0,2.33,2.33,3.61,5.42,3.61,8.71,0,2.78-.93,5.42-2.62,7.57l4.61,4.61-2.12,2.12Z"/>
+            </symbol> 
+            <symbol id="ICONSwfit"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM21.85,32.5v3h-7.35v-7.35h3v2.23l5.29-5.29,2.12,2.12-5.29,5.29h2.23ZM35.5,21.85h-3v-2.23l-5.29,5.29-2.12-2.12,5.29-5.29h-2.23v-3h7.35v7.35Z"/>
+            </symbol>
+            <symbol id="ICONSwfull"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM22.62,35.5h-8.12v-8.12h3v5.12h5.12v3ZM22.62,17.5h-5.12v5.12h-3v-8.12h8.12v3ZM35.5,35.5h-8.12v-3h5.12v-5.12h3v8.12ZM35.5,22.62h-3v-5.12h-5.12v-3h8.12v8.12Z"/>
+            </symbol>
+            <symbol id="ICONSpages" viewBox="0 0 50 50"><path d="M24,19.8c-1.97-1.11-6.49-2.47-10.21-2.58v16.23c3.28.04,6.59.84,10.21,2.46v-16.12ZM22.79,33.47c-.48-.2-1.01-.41-1.59-.61-1.86-.63-3.91-1.09-5.78-1.31-.16-.02-.31-.02-.46-.04v-1.29c.24.02.47.03.71.06,2.01.23,4.22.74,6.22,1.41.32.11.62.22.91.33v1.45ZM22.79,30.73c-.48-.2-1.01-.41-1.59-.61-1.86-.63-3.91-1.09-5.78-1.31-.16-.02-.31-.02-.46-.04v-1.29c.24.02.47.03.71.06,2.01.23,4.22.74,6.22,1.41.32.11.62.22.91.33v1.45ZM22.79,27.99c-.48-.2-1.01-.41-1.59-.61-1.86-.63-3.91-1.09-5.78-1.31-.16-.02-.31-.02-.46-.04v-1.29c.24.02.47.03.71.06,2.01.23,4.22.74,6.22,1.41.32.11.62.22.91.33v1.45ZM22.79,22.51v2.74c-.48-.2-1.01-.41-1.59-.61-1.86-.63-3.91-1.09-5.78-1.31-.16-.02-.31-.02-.46-.04v-4.03c.24.02.47.03.71.06,2.01.23,4.22.74,6.22,1.41.32.11.62.22.91.33v1.45ZM25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM38.21,35.51l-1.03-.04c-3.72-.13-7.45.8-11.74,2.91l-.44.22-.44-.22c-4.29-2.12-7.99-3.04-11.74-2.91l-1.03.04V15.26l.97-.03c.39-.01.79,0,1.2,0v-3.8l1.07.08c4.48.32,8.05,2.98,9.98,5.76,1.92-2.77,5.5-5.44,9.98-5.76l1.07-.08v3.8c.4-.01.8-.02,1.2,0l.97.03v20.25ZM21.2,21.9c.13.04.25.09.37.13v1.34c-1.75-.57-3.63-1-5.4-1.24v-1.44c1.66.24,3.41.66,5.03,1.2ZM28,16.79c1.51-1.48,3.59-2.72,6.05-3.15v1.75c-2.13.26-4.27.79-6.05,1.4ZM26,35.92c3.63-1.62,6.93-2.42,10.21-2.46v-16.23c-3.72.11-8.24,1.46-10.21,2.58v16.12ZM27.26,21.06c.29-.11.59-.22.91-.33,2-.67,4.21-1.17,6.22-1.41.25-.03.47-.04.71-.06v1.29c-.16.01-.3.02-.46.04-1.87.22-3.92.68-5.78,1.31-.58.2-1.11.4-1.59.61v-1.45ZM27.26,23.8c.29-.11.59-.22.91-.33,2-.67,4.21-1.17,6.22-1.41.25-.03.47-.04.71-.06v1.29c-.16.01-.3.02-.46.04-1.87.22-3.92.68-5.78,1.31-.58.2-1.11.4-1.59.61v-1.45ZM27.26,26.54c.29-.11.59-.22.91-.33,2-.67,4.21-1.17,6.22-1.41.25-.03.47-.04.71-.06v1.29c-.16.01-.3.02-.46.04-1.87.22-3.92.68-5.78,1.31-.58.2-1.11.4-1.59.61v-1.45ZM27.26,29.28c.29-.11.59-.22.91-.33,2-.67,4.21-1.17,6.22-1.41.25-.03.47-.04.71-.06v1.29c-.16.01-.3.02-.46.04-1.87.22-3.92.68-5.78,1.31-.58.2-1.11.4-1.59.61v-1.45ZM28.17,31.69c2-.67,4.21-1.17,6.22-1.41.25-.03.47-.04.71-.06v1.29c-.16.01-.3.02-.46.04-1.87.22-3.92.68-5.78,1.31-.58.2-1.11.4-1.59.61v-1.45c.29-.11.59-.22.91-.33ZM22,16.79c-1.78-.61-3.92-1.14-6.05-1.4v-1.76c2.46.43,4.54,1.67,6.05,3.15Z"/>
+            </symbol>
+            <symbol id="ICONSnavigator"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM16.18,34.96c0,1.49-1.21,2.69-2.69,2.69h-3.08v-3h2.78V15.35h-2.78v-3h3.08c1.48,0,2.69,1.21,2.69,2.69v19.92ZM32.36,34.96c0,1.49-1.21,2.69-2.69,2.69h-9.33c-1.48,0-2.69-1.21-2.69-2.69V15.04c0-1.48,1.21-2.69,2.69-2.69h9.33c1.48,0,2.69,1.21,2.69,2.69v19.92ZM39.59,15.35h-2.78v19.31h2.78v3h-3.08c-1.48,0-2.69-1.21-2.69-2.69V15.04c0-1.48,1.21-2.69,2.69-2.69h3.08v3ZM20.64,15.35h8.71v19.31h-8.71V15.35Z"/>
+            </symbol>
+            <symbol id="ICONSfirstpage"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM20.99,34.67h-3V15.33h3v19.35ZM35.31,33.17l-2.12,2.12-10.29-10.29,10.29-10.29,2.12,2.12-8.17,8.17,8.17,8.17Z"/>
+            </symbol>
+            <symbol id="ICONSpreviouspage"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM34.09,26.5h-14.57l5.06,5.06-2.12,2.12-8.68-8.68,8.68-8.68,2.12,2.12-5.06,5.06h14.57v3Z"/>
+            </symbol>
+            <symbol id="ICONSnextpage"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM27.54,33.68l-2.12-2.12,5.06-5.06h-14.57v-3h14.57l-5.06-5.06,2.12-2.12,8.68,8.68-8.68,8.68Z"/>
+            </symbol>
+            <symbol id="ICONSlastpage"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM16.81,35.29l-2.12-2.12,8.17-8.17-8.17-8.17,2.12-2.12,10.29,10.29-10.29,10.29ZM32.01,34.67h-3V15.33h3v19.35Z"/>
+            </symbol>
+            <symbol id="ICONSprint"  viewBox="0 0 50 50"><path d="M19.73,30.9h10.54v5.05h-10.54v-5.05ZM30.45,14.05h-10.91v3.66h10.91v-3.66ZM50,25c0,13.81-11.19,25-25,25S0,38.81,0,25,11.19,0,25,0s25,11.19,25,25ZM38.27,21.31c0-2.02-1.34-3.6-3.05-3.6h-1.77v-6.66h-16.91v6.66h-1.77c-1.71,0-3.05,1.58-3.05,3.6v9.88c0,2.02,1.34,3.6,3.05,3.6h1.96v1.58c0,1.42,1.15,2.57,2.57,2.57h11.39c1.42,0,2.57-1.15,2.57-2.57v-1.58h1.96c1.71,0,3.05-1.58,3.05-3.6v-9.88ZM35.11,20.71c.06.08.16.28.16.6v9.88c0,.32-.1.52-.16.6h-1.84v-1.32c0-1.42-1.15-2.57-2.57-2.57h-11.39c-1.42,0-2.57,1.15-2.57,2.57v1.32h-1.84c-.06-.08-.16-.28-.16-.6v-9.88c0-.32.1-.52.16-.6h20.22ZM21.03,22.96h-4.21v2h4.21v-2Z"/>
+            </symbol>
+            <symbol id="ICONSsave"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM34.4,37.88l-9.4-5.9-9.4,5.9V13.34h18.81v24.54ZM25,28.44l-6.4,4.02v-16.12h12.81v16.12l-6.4-4.02Z"/>
+            </symbol> 
+            <symbol id="ICONSdownload"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM25.04,38.74l-5.56-5.56,2.12-2.12,1.94,1.94v-6.6h3v6.6l1.94-1.94,2.12,2.12-5.56,5.56ZM32.45,34.36v-3c2.7,0,4.89-2.19,4.89-4.89,0-2.39-1.71-4.4-4.08-4.8l-1.21-.2-.04-1.23c-.1-3.38-2.82-6.02-6.2-6.02-3.15,0-5.8,2.36-6.16,5.48l-.15,1.26-1.27.06c-2.77.13-4.94,2.4-4.94,5.16s2.33,5.19,5.19,5.19v3c-4.51,0-8.19-3.67-8.19-8.19,0-3.96,2.81-7.27,6.6-8.01,1.01-4.04,4.66-6.95,8.93-6.95,4.62,0,8.41,3.33,9.09,7.78,3.21,1.04,5.43,4.02,5.43,7.48,0,4.35-3.54,7.89-7.89,7.89Z"/>
+            <symbol id="ICONSclip"  viewBox="0 0 50 50"><path d="M19.74,15.96c.97.96.97,2.54,0,3.5-.97.97-2.54.97-3.5,0-.96-.96-.96-2.54,0-3.5.97-.97,2.54-.97,3.5,0ZM16.24,30.54c-.96.96-.96,2.54,0,3.5s2.54.97,3.5,0c.97-.96.97-2.54,0-3.5-.97-.97-2.54-.97-3.5,0ZM50,25c0,13.81-11.19,25-25,25S0,38.81,0,25,11.19,0,25,0s25,11.19,25,25ZM35.28,33.08l-6.33-6.33-1.92,1.92,8.25,8.25c1.06-1.06,1.06-2.78,0-3.84ZM31.1,26.39c.81,0,1.47-.66,1.47-1.47s-.66-1.47-1.47-1.47-1.47.66-1.47,1.47.66,1.47,1.47,1.47ZM37.11,24.92c0-.81-.66-1.47-1.47-1.47s-1.47.66-1.47,1.47.66,1.47,1.47,1.47,1.47-.66,1.47-1.47ZM37.2,15c-1.06-1.06-2.78-1.06-3.84,0l-8.08,8.08-2.8-2.8c1.13-1.98.87-4.55-.82-6.24-2.02-2.02-5.32-2.02-7.34,0-2.02,2.02-2.02,5.32,0,7.34,1.69,1.69,4.26,1.95,6.24.82l2.8,2.8-2.8,2.8c-1.98-1.13-4.55-.87-6.24.82-2.02,2.02-2.02,5.32,0,7.34,2.02,2.02,5.32,2.02,7.34,0,1.69-1.69,1.95-4.26.82-6.24l14.73-14.73ZM15,26.39c.81,0,1.47-.66,1.47-1.47s-.66-1.47-1.47-1.47-1.47.66-1.47,1.47.66,1.47,1.47,1.47ZM19.54,26.39c.81,0,1.47-.66,1.47-1.47s-.66-1.47-1.47-1.47-1.47.66-1.47,1.47.66,1.47,1.47,1.47Z"/>
+            </symbol>  
+            <symbol id="ICONScontents"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM14.41,23.89h13.69v2.42h-13.69v-2.42ZM34.77,34.27H14.41v-2.42h20.36v2.42ZM34.77,18.35H14.41v-2.42h20.36v2.42Z"/>
+            </symbol>
+            <symbol id="ICONvideo"  viewBox="0 0 50 50"><path d="M33.61,25l-14.58,8.42v-16.84l14.58,8.42ZM50,25c0,13.81-11.19,25-25,25S0,38.81,0,25,11.19,0,25,0s25,11.19,25,25ZM39.61,25l-23.58-13.61v27.23l23.58-13.61Z"/>
+            </symbol>
+            <symbol id="ICONshare"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM25,14.53l6.25,6.25-2.12,2.12-2.62-2.62v9.53h-3v-9.53l-2.62,2.62-2.12-2.12,6.25-6.25ZM33.45,34.85h-16.89v-8.79h3v5.79h10.89v-5.79h3v8.79Z"/>
+            </symbol>
+            <symbol id="ICONcopy"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM25.01,41.86l-8.15-8.15,2.12-2.12,4.53,4.53v-14.35h3v14.35l4.53-4.53,2.12,2.12-8.15,8.15ZM36.81,27.53h-7.01v-3h4.01v-8.86h-17.61v8.86h4.01v3h-7.01v-14.86h23.61v14.86Z"/>
+            </symbol>
+            <symbol id="ICONsearch"  viewBox="0 0 50 50"><path d="M25,0C11.19,0,0,11.19,0,25s11.19,25,25,25,25-11.19,25-25S38.81,0,25,0ZM36.65,38.78l-4.61-4.61c-2.22,1.73-4.89,2.61-7.57,2.61-3.15,0-6.31-1.2-8.71-3.6-2.33-2.33-3.61-5.42-3.61-8.71s1.28-6.38,3.61-8.71c4.8-4.8,12.61-4.8,17.41,0,2.33,2.33,3.61,5.42,3.61,8.71,0,2.78-.93,5.42-2.62,7.57l4.61,4.61-2.12,2.12ZM31.05,17.89c-1.82-1.81-4.2-2.72-6.58-2.72s-4.77.91-6.58,2.72c-3.63,3.63-3.63,9.54,0,13.17s9.54,3.63,13.17,0,3.63-9.54,0-13.17Z"/>
+            </symbol>
+        </svg>
+</div>
+<div class="faqMOBnav">
+  <input type="checkbox" id="menuFAQnavtoggler" class="toggleFAQnavcheckbox" />
+  <label for="menuFAQnavtoggler" class="hamburgerFAQlabel" aria-label="Toggle Navigation Menu">
+    <span class="hamburgerFAQline"></span>
+    <span class="hamburgerFAQline"></span>
+    <span class="hamburgerFAQline"></span>
+  </label>
+  <nav class="faqBODYnav" aria-label="Section: Register">
+    <div class="faqBODYnavitem hoverBlue" style="border: 0;"><a href="#Home">Home</a></div>
+    <div class="faqBODYnavitem hoverGold" style="border: 0;"><a href="#Register">How do I register/sign in?</a></div>
+    <div class="faqBODYnavitem hoverRed" style="border: 0;"><a href="#Access">How do I access the paper?</a></div>
+    <div class="faqBODYnavitem hoverGreen" style="border: 0;"><a href="#Navigate">How do I navigate the paper?</a></div>
+    <div class="faqBODYnavitem hoverViolet" style="border: 0;"><a href="#Account">How do I manage my account?</a></div>
+    <div class="faqBODYnavitem hoverOrange" style="border: 0;"><a href="#Contacts">How do I get help?</a></div>
+  </nav>
+</div>
+<main class="faqALL">
+<header class="faqARTcontainer" style="pointer-events: none; touch-action: none;">
+    <div class="faqARTwrapper">
+        <div class="faqARTmag">
+            <div>
+                <img src="https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnewspaper-faq.s3.us-east-2.amazonaws.com%2Fimages%2FmagGlassWorked.png&data=05%7C02%7Csmckeown-young%40advancelocal.com%7Cf263a63ba8184968825808df09cd48bb%7C1fe6294574e64203848fb9b82929f9d4%7C0%7C0%7C639240449451149794%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=dbv9fmiDp7GpdKuvLZMbYV%2Fz4nyALudU25Lr7xI9rwc%3D&reserved=0">
+            </div>
+        </div>
+    </div>
+</header>
+    <div class="faqHEROcontainer faqHEROback">
+        <section class="faqBODYwrapper" id="Home">
+            <div class="faqHEROwrapper">
+                <div class="faqHEROimg">
+                    <div class="faqHEROgrid">
+                        <div class="faqHEROgriditem"><svg aria-hidden="false" role="img" aria-label="The Star-Ledger logo"><use href="#IconNewarkStarLedger"/></svg></div>
+                        <div class="faqHEROgriditem"><svg aria-hidden="false" role="img" aria-label="The Times logo"><use href="#IconTrentonTimes"/></svg></div>
+                        <div class="faqHEROgriditem"><svg aria-hidden="false" role="img" aria-label="South Jersey Times logo"><use href="#IconSouthJerseyTimes"/></svg></div>
+
+                        <div class="faqHEROgriditem"><svg aria-hidden="true" role="img" aria-label="Box"><use href="#Box"/></svg></div>
+                    </div>
+                </div>
+                <div class="faqHEROtext">
+                    <h1 class="faqHEADbig">How can we help you?</h1>
+                    <h1 class="faqHEADbig hoverGold"><a href="#Register">How do I register/sign in?</a></h1>
+                    <h1 class="faqHEADbig hoverRed"><a href="#Access">How do I access the paper?</a></h1>
+                    <h1 class="faqHEADbig hoverGreen"><a href="#Navigate">How do I navigate the paper?</a></h1>
+                    <h1 class="faqHEADbig hoverViolet"><a href="#Account">How do I manage my account?</a></h1>
+                    <h1 class="faqHEADbig hoverOrange"><a href="#Contacts">How do I get help?</a></h1>
+                </div>
+            </div>
+        </section>
+    </div>
+    <section class="faqBODYcontainer faqBODYdark faqBODYgold" id="Register">
+            <nav class="faqBODYnav" aria-label="Section: Register">
+                    <div class="faqBODYnavitem navBlue"><a href="#Home">Home</a></div>
+                    <div class="faqBODYnavitem navRed"><a href="#Access">How do I access the paper?</a></div>
+                    <div class="faqBODYnavitem navGreen"><a href="#Navigate">How do I navigate the paper?</a></div>
+                    <div class="faqBODYnavitem navViolet"><a href="#Account">How do I manage my account?</a></div>
+                    <div class="faqBODYnavitem navOrange"><a href="#Contacts">How do I get help?</a></div>
+            </nav>
+        <div class="faqBODYwrapper">
+            <div class="faqQUESTIONcontainer">
+                <div> 
+                    <h1 class="faqHEADbig"><span class="faqHEADunderline">How do I</span> register/sign in?</h1>
+                </div>
+                <div class="faqQUESTIONwrapper">
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I get access to the online newspaper? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <span class="faqTXTanswer"><strong>If you're a Subscriber, </strong>follow these simple steps: </span>
+                            <div class="faqTXTsub faqRESETaccordian faqGAP faqPADDINGtop">
+                                <div><p>●&nbsp; On your device, open the internet. (like Safari, Chrome, or Edge)</p></div>
+                                <div><p>●&nbsp; At the top of the screen, tap the long white bar.</p></div>
+                                <div><details class="faqSUBaccordian">
+                                    <summary>●&nbsp; Go to your myAccount page. Find yours here. <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg></summary>
+                                    <div class="faqBODYlist faqSUBindent faqTXTsub">
+                                        <div><a href="https://myaccount.nj.com/sl/home" target="_blank" aria-label="myaccount.nj.com/sl">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                            <span><strong>The Star-Ledger.</strong> myaccount.nj.com/sl</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/tt/home" target="_blank" aria-label="myaccount.nj.com/tt">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                            <span><strong>The Times.</strong> myaccount.nj.com/tt</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/sj/home" target="_blank" aria-label="myaccount.nj.com/sj">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                            <span><strong>South Jersey Times.</strong> myaccount.nj.com/sj</span>
+                                        </a></div>
+
+                                    </div>
+                                </details></div>
+                                <div><p>●&nbsp; Tap Go or Enter to open the page.</p></div>
+                                <div><p>●&nbsp; Tap on “REGISTER.” Once registered, your subscription will be activated and you&rsquo;ll have immediate access to the online newspaper. Remember you can add up to four additional family or friends email addresses!</p></div>
+                            </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a01access.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a01access.pdf" download="Michigan Online Newspapers FAQ. How to Access the Online Newspaper." rel="noopener noreferrer" target="_blank" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><span><strong>Watch. </strong>How to register your account for online access.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;">
+                                        <iframe src="https://share.synthesia.io/embeds/videos/481d3d10-ee6e-420f-98fb-fa2dccdf11dd" loading="lazy" title="Synthesia video player - Michigan Online Newspapers - How to register your account for online access" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe>
+                                    </div>
+                                </details>   
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I share access with family & friends? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <span class="faqTXTanswer"><strong>With Family Share </strong>you can add up to four more individual logins at no extra cost. Here's how. </span>
+                            <div class="faqTXTsub faqRESETaccordian faqGAP faqMARGINbottom faqPADDINGtop">
+                                <div><details class="faqSUBaccordian">
+                                    <summary>●&nbsp; Go to your myAccount page. Find yours here.<svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg></summary>
+                                    <div class="faqBODYlist faqSUBindent faqTXTsub">
+                                        <div><a href="https://myaccount.nj.com/sl/home" target="_blank" aria-label="myaccount.nj.com/sl">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                            <span><strong>The Star-Ledger.</strong> myaccount.nj.com/sl</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/tt/home" target="_blank" aria-label="myaccount.nj.com/tt">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                            <span><strong>The Times.</strong> myaccount.nj.com/tt</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/sj/home" target="_blank" aria-label="myaccount.nj.com/sj">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                            <span><strong>South Jersey Times.</strong> myaccount.nj.com/sj</span>
+                                        </a></div>
+
+                                    </div>
+                                </details></div>
+                                <div><p>●&nbsp;  If already signed in, Sign Out before proceeding.</p></div>
+                                <div><p>●&nbsp; Tap on &lsquo;REGISTER.&rsquo; Once registered, your subscription will be activated and you&rsquo;ll have immediate access to the online newspaper. Remember you can add up to four additional family or friends email addresses!</p></div>
+                                <div><p>●&nbsp; Tap Go or Enter to open the page.</p></div>
+                                <div><p>●&nbsp; Click the big &lsquo;ACTIVATE&rsquo; button.</p></div>
+                                <div><p>●&nbsp; Click the &lsquo;CONTINUE&rsquo; button.</p></div>
+                                <div><p>●&nbsp; Enter the email address of each family member.</p></div>
+                                <div><p>●&nbsp; Set up a password for each account.</p></div>
+                                <div><p>●&nbsp; Click the &lsquo;Create Account&rsquo; button.</p></div>
+                                <div><p>●&nbsp; Select a primary look up option from the pulldown AND enter it below.</p></div>
+                                <div><p>●&nbsp; Select a look up option from the pulldown AND enter it below.</p></div>
+                                <div><p>●&nbsp; Click &lsquo;Link Subscription.&rsquo;</p></div>
+                            </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a02familyshare.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a02familyshare.pdf" download="Michigan Online Newspapers FAQ. FAQ How to Share access with family and friends" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How do I share access with family and friends?</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/79a63be3-3c0f-4f51-8e23-eea0b2677916" loading="lazy" title="Synthesia video player - Michigan Online Newspapers - How do I share access with family and friends?" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I log in?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                          <div class="faqGAP faqMARGINbottom">
+                            <div><p class="faqTXTanswer"><strong>Through the browser,</strong> please ensure you sign in at the top-right corner of the webpage with your subscription email address and password.</p></div>
+                            <div><p class="faqTXTanswer"><strong>Through the App,</strong> tap on the menu on the top-right corner to sign in under “Account”. </p></div>   
+                          </div>
+
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a03login.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a03login.pdf" download="Michigan Online Newspapers FAQ. How to log in" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to Log In.</span>
+                                    </summary>
+                                        <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/11c04132-23c6-4303-8ebf-7dcfbad6f65f" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to Log In" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>         
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            I'm having trouble logging in. What now?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                          <div class="faqGAP faqMARGINbottom">
+                            <div><p class="faqTXTanswer"><strong>If accessing through the browser,</strong> please ensure you sign in at the top-right corner of the webpage (blue sign in button) with your subscription email address and password.</p></div>
+                            <div><p class="faqTXTanswer"><strong>If accessing through the App,</strong> tap on the menu ☰ on the top-right corner to sign in under “Account”.</p></div>
+                            <div><p class="faqTXTanswer"><strong>If you run into trouble,</strong> please call or email Customer Service and a team member will assist you. </p></div> 
+                          </div>
+
+                            <hr class="faqHR">
+
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                       
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=I'm%20having%20trouble%20logging%20in.%20Please%20help.&body=Please%20help%20me%20log%20in%20to%20my%20New%20Jersey%20Newspaper.%20" target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>     
+                        </div>
+                    </details>                  
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faqBODYcontainer faqBODYlight faqBODYred" id="Access">
+            <nav class="faqBODYnav" aria-label="Section: Access">
+                <div class="faqBODYnavitem navBlue"><a href="#Home">Home</a></div>
+                <div class="faqBODYnavitem navGold"><a href="#Register">How do I register/sign in?</a></div>
+                <div class="faqBODYnavitem navGreen"><a href="#Navigate">How do I navigate the paper?</a></div>
+                <div class="faqBODYnavitem navViolet"><a href="#Account">How do I manage my account?</a></div>
+                <div class="faqBODYnavitem navOrange"><a href="#Contacts">How do I get help?</a></div>
+            </nav>
+        <div class="faqBODYwrapper">
+            <div class="faqQUESTIONcontainer">
+                <h1 class="faqHEADbig"><span class="faqHEADunderline">How do I</span> access the paper?</h1>
+                <div class="faqQUESTIONwrapper">
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            What is the easiest way to open the newspaper? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <span class="faqTXTanswer"><strong>If you're a Subscriber, </strong>follow these simple steps: </span>
+                            <div class="faqTXTsub faqRESETaccordian faqGAP faqMARGINbottom faqPADDINGtop">
+                                <div><p>●&nbsp; On your device, open the internet. (like Safari, Chrome, or Edge)</p></div>
+                                <div><p>●&nbsp; At the top of the screen, tap the long white bar.</p></div>
+                                <div><details class="faqSUBaccordian">
+                                    <summary>●&nbsp; Go to your myAccount page. Find yours here. <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg></summary>
+                                    <div class="faqBODYlist faqSUBindent faqTXTsub">
+                                        <div><a href="https://myaccount.nj.com/sl/home" target="_blank" aria-label="myaccount.nj.com/sl">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                            <span><strong>The Star-Ledger.</strong> myaccount.nj.com/sl</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/tt/home" target="_blank" aria-label="myaccount.nj.com/tt">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                            <span><strong>The Times.</strong> myaccount.nj.com/tt</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/sj/home" target="_blank" aria-label="myaccount.nj.com/sj">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                            <span><strong>South Jersey Times.</strong> myaccount.nj.com/sj</span>
+                                        </a></div>
+
+                                    </div>
+                                </details></div>
+                                <div class="faqMARGINbottom"><p>●&nbsp; Tap &lsquo;Go&rsquo; or &lsquo;Enter.&rsquo; That&rsquo;s it—your newspaper will open..</p></div>
+                                <span class="faqTXTanswer"><strong>Save a bookmark. </strong>Save this page to your browser bookmarks for fast, direct access anytime. </span>
+                                <div><p>●&nbsp; When the newspaper is open, look for a star ★ or “Save” button.</p></div>
+                                <div><p>●&nbsp; Tap it once to bookmark the page.</p></div>
+                                <div><p>●&nbsp; Next time, just tap the saved link—no typing needed.</p></div>
+                            </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/b01opening.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/b01opening.pdf" download="Michigan Online Newspapers FAQ. How to open the online newspaper" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><span><strong>Watch. </strong>Easiest way to open the newspaper?</span>
+                                    </summary>
+                                        <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/934add1f-e65a-4140-ad03-8c0707698ab6" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-Easiest way to open the newspaper?" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Can I save the website so I don&rsquo;t have to type it every day?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+
+                            <div class="faqGAP faqMARGINbottom">
+                                <div class="faqTXTanswer"><p><strong>Yes—this is the easiest option!</strong> follow these simple steps:</p> </div>
+                                <p class="faqTXTsub">●&nbsp; When the newspaper is open, look for a star ★ or “Save” button.</p>
+                                <p class="faqTXTsub">●&nbsp; Tap it once to bookmark the page.</p>
+                                <p class="faqTXTsub">●&nbsp; Next time, just tap the saved link—no typing needed.</p>
+                            </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/b02bookmark.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/b02bookmark.pdf" download="Michigan Online Newspapers FAQ. How to save your link to the online newspaper for easy access" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to save the website for easy access.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/742cc02b-daaf-4d15-932a-5fa326dbbc8a" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to save the website for easy access" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I download the app?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div class="faqTXTanswer"><p><strong>Please visit the App Store</strong> on your device and search for our online newspaper app or tap on your newspaper from the list below. Select from the Apple App Store or the Google Play Store, then download the app and sign in to enjoy the best reading experience!</p> </div>
+                            <div class="faqTXTsub faqBODYlistapp faqBODYlist">
+                                <div class="faqBODYlistitem">
+                                    <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                    <p>The Star-Ledger.</p>
+                                    <div>
+                                        <a class="faqSHOWapple" href="https://apps.apple.com/us/app/the-star-ledger/id530250550" target="_blank" aria-label="Search The Star-Ledger in the Apple App Store"><svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="apple icon"><use xlink:href="#AppleApp"></use></svg></a>
+                                        <a class="faqSHOWgoogle" href="https://play.google.com/store/apps/details?id=com.advancelocal.starledger&hl=en_US" target="_blank" aria-label="Search The Star-Ledger in the Google Play Store"><svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="google icon"><use xlink:href="#GoogleApp"></use></svg></a>
+                                        <div class="faqHIDEdescription">
+                                            <div class="faqHIDEapple">Apple App Store</div>
+                                            <div class="faqHIDEgoogle">Google Play Store</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="faqBODYlistitem">
+                                    <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                    <p>The Times.</p>
+                                    <div>
+                                        <a class="faqSHOWapple" href="https://apps.apple.com/us/app/the-times-of-trenton/id1226062340" target="_blank" aria-label="Search The Times in the Apple App Store"><svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="apple icon"><use xlink:href="#AppleApp"></use></svg></a>
+                                        <a class="faqSHOWgoogle" href="https://play.google.com/store/apps/details?id=com.nj.timesoftrenton" target="_blank" aria-label="Search The Times in the Google Play Store"><svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="google icon"><use xlink:href="#GoogleApp"></use></svg></a>
+                                        <div class="faqHIDEdescription">
+                                            <div class="faqHIDEapple">Apple App Store</div>
+                                            <div class="faqHIDEgoogle">Google Play Store</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="faqBODYlistitem">
+                                    <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                    <p>South Jersey Times.</p>
+                                    <div>
+                                        <a class="faqSHOWapple" href="https://apps.apple.com/us/app/south-jersey-times/id1230207821" target="_blank" aria-label="Search South Jersey Times in the Apple App Store"><svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="apple icon"><use xlink:href="#AppleApp"></use></svg></a>
+                                        <a class="faqSHOWgoogle" href="https://play.google.com/store/apps/details?id=com.nj.southjerseytimes" target="_blank" aria-label="Search South Jersey Times in the Google Play Store"><svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="google icon"><use xlink:href="#GoogleApp"></use></svg></a>
+                                        <div class="faqHIDEdescription">
+                                            <div class="faqHIDEapple">Apple App Store</div>
+                                            <div class="faqHIDEgoogle">Google Play Store</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>      
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            I didn&rsquo;t receive my daily email. Can I still read the newspaper?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div class="faqTXTanswer"><p><strong>Yes! </strong> You can always read today's newspaper, even without the email. Go directly to your newspaper by selecting yours from the list below.</p> 
+                            </div>
+                                    <div class="faqBODYlist faqTXTsub" style="padding-top: 10px;">
+                                        <div><a href="https://reader.sl.nj.com" target="_blank" aria-label="myaccount.nj.com/sl">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                            <span><strong>The Star-Ledger.</strong> reader.sl.nj.com</span>
+                                        </a></div>
+                                        <div><a href="https://reader.tt.nj.com " target="_blank" aria-label="myaccount.nj.com/tt">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                            <span><strong>The Times.</strong> reader.tt.nj.com </span>
+                                        </a></div>
+                                        <div><a href="https://reader.sj.nj.com" target="_blank" aria-label="myaccount.nj.com/sj">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                            <span><strong>South Jersey Times.</strong> reader.sj.nj.com</span>
+                                        </a></div>
+                                    </div>   
+                            <hr class="faqHR">
+                            <div><p class="faqTXTanswer" style="margin: 20px 0;"><strong>If you'd like to start receiving the daily email to your inbox again,</strong> please contact customer service. </p></div>  
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                         
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=Please%20restart%20my%20Daily%20email&body=I'd%20like%20to%20start%20receiving%20my%20New%%20Newspaper%20Daily%20email%20to%20my%20inbox%20again." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>                    
+                            </div>     
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Why do I get a daily email?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer" style="margin-bottom: 5px;"><strong>The email is a helpful reminder that your newspaper is ready.</strong> <br>It includes a shortcut link. But it is not required to read your newspaper</p> </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/b03email.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/b03email.pdf" download="Michigan Online Newspapers FAQ. The daily email" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>Why do I get a daily email?</span>
+                                    </summary>
+                                        <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/b54b5a81-2a46-4c4d-aacb-238ab699dd7f" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-Why do I get a daily email?" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            What if the email link doesn&rsquo;t work?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div class="faqTXTanswer"><p><strong>No problem! </strong> Go directly to your newspaper by selecting yours from the list below. This will always work, even if the email link has an issue.</p> </div>
+                                    <div class="faqBODYlist faqTXTsub" style="padding-top: 10px;">
+                                        <div><a href="https://reader.sl.nj.com" target="_blank" aria-label="myaccount.nj.com/sl">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                            <span><strong>The Star-Ledger.</strong> reader.sl.nj.com</span>
+                                        </a></div>
+                                        <div><a href="https://reader.tt.nj.com " target="_blank" aria-label="myaccount.nj.com/tt">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                            <span><strong>The Times.</strong> reader.tt.nj.com </span>
+                                        </a></div>
+                                        <div><a href="https://reader.sj.nj.com" target="_blank" aria-label="myaccount.nj.com/sj">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                            <span><strong>South Jersey Times.</strong> reader.sj.nj.com</span>
+                                        </a></div>
+                                    </div> 
+                            <hr class="faqHR">
+                            <div><p class="faqTXTanswer" style="margin: 20px 0;"><strong>If the problem persists,</strong> please contact customer service. </p></div>  
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                           
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=My%20Daily%20email%20link%20isn't%20working.%20Please%20help.&body=My%20New%20Jersey%20Newspaper%20Daily%20email%20is%20no%20longer%20working.%20Please%20help%20me%20fix%20the%20issue." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>       
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            The online newspaper edition is missing or there is something wrong.
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>We sincerely apologize for the inconvenience.</strong> Please be assured that our team is aware of the technical issue and is working to resolve it as quickly as possible. We take pride in delivering a seamless experience, though we recognize that unexpected technical issues can occasionally occur. </p></div>  
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faqBODYcontainer faqBODYdark faqBODYgreen" id="Navigate">
+            <nav class="faqBODYnav" aria-label="Section: Navigate">
+                <div class="faqBODYnavitem navBlue"><a href="#Home">Home</a></div>
+                <div class="faqBODYnavitem navGold"><a href="#Register">How do I register/sign in?</a></div>
+                <div class="faqBODYnavitem navRed"><a href="#Access">How do I access the paper?</a></div>
+                <div class="faqBODYnavitem navViolet"><a href="#Account">How do I manage my account?</a></div>
+                <div class="faqBODYnavitem navOrange"><a href="#Contacts">How do I get help?</a></div>
+            </nav>
+        <div class="faqBODYwrapper">
+            <div class="faqQUESTIONcontainer">
+                <div>
+                    <h1 class="faqHEADbig"><span class="faqHEADunderline">How do I</span> navigate the paper?</h1>
+                </div>
+                <div class="faqQUESTIONwrapper">
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Can you help me find my way around?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Your newspaper, your way.</strong> You can access your newspaper through your browser or the app.</p></div>
+                            <div><p class="faqTXTanswer"><strong>Glossary.</strong> Tap here to see the definitive guide to the buttons and what they can do. Hover over the icon to see it larger.</div>
+                                <div class="faqBODYlist faqTXTsub faqPADDINGtop">
+                                    <div class="faqGRIDlistcontainGrid">
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="back icon"><use xlink:href="#ICONarrowback01"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Back.</strong></p>
+                                            <p>Previous page or article. <i>Sits left of content.</i></p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="next icon"><use xlink:href="#ICONarrownextk01"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Next.</strong></p>
+                                            <p>Next page or article. <i>Sits right of content.</i></p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="table of contents icon"><use xlink:href="#ICONScontents"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Table of Contents.</strong></p>
+                                            <p>A list of pages.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="lock icon"><use xlink:href="#ICONSlock"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Lock.</strong></p>
+                                            <p>Default state. Locks the zoom.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="zoom out icon"><use xlink:href="#ICONSzoomout"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Zoom out.</strong></p>
+                                            <p>Minimizes content. <i>First click the 'Lock' button to unlock.</i></p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="zoom in icon"><use xlink:href="#ICONSzoomin"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Zoom in.</strong></p>
+                                            <p>Magnifies content. <i>First click the 'Lock' button to unlock.</i></p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="fit to window icon"><use xlink:href="#ICONSwfit"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Fit to Window.</strong></p>
+                                            <p>Make content width fill the browser window.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="full screen mode icon"><use xlink:href="#ICONSwfull"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Full screen mode.</strong></p>
+                                            <p>Maximize the content to fill your full screen.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="single or double page icon"><use xlink:href="#ICONSpages"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Single or Double page.</strong></p>
+                                            <p>Double page layout feels like an unfolded newspaper spread.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="navigator icon"><use xlink:href="#ICONSnavigator"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Navigator.</strong></p>
+                                            <p>Opens a scrollable page-by-page view.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="first page icon"><use xlink:href="#ICONSfirstpage"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>First page.</strong></p>
+                                            <p>First page of the edition.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="previous page icon"><use xlink:href="#ICONSpreviouspage"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Previous page.</strong></p>
+                                            <p>One page back from the current page.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="next page icon"><use xlink:href="#ICONSnextpage"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Next page.</strong></p>
+                                            <p>One page forward from the current page.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="last page icon"><use xlink:href="#ICONSlastpage"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Last page.</strong></p>
+                                            <p>Last page of the edition.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="save icon"><use xlink:href="#ICONSsave"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Save.</strong></p>
+                                            <p>Save the page to your library. See below for more information.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="download icon"><use xlink:href="#ICONSdownload"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Download.</strong></p>
+                                            <p>Save the page to your desktop.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="print icon"><use xlink:href="#ICONSprint"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Print.</strong></p>
+                                            <p>Print the page, or select the clip icon to print part of a page.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="clip icon"><use xlink:href="#ICONSclip"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Clip.</strong></p>
+                                            <p>Select a portion of the page to print.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="share icon"><use xlink:href="#ICONshare"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Share.</strong></p>
+                                            <p>Click to share the page with others.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Save the Glossary to your files. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c01glossary.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c01glossary.pdf" download="Michigan Online Newspapers FAQ. The Glossary" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I print an article or crossword puzzle? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div class="faqBODYlist faqTXTsub" style="margin: 0; padding: 0;">
+                                <div class="faqGRIDlistcontainFlex" style="margin: 0; padding: 0;">
+                                    <div class="faqGRIDlistcard" style="flex: 3; gap: 5px;">
+                                        <div class="faqGRIDlistCONTENT">
+                                            <p><strong>From the app,</strong> follow these steps:</p>
+                                        </div>
+                                        <div class="faqGRIDlistcardSub01">
+                                            <div>
+                                                <div class="faqGRIDlistICON">
+                                                    <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="share icon"><use xlink:href="#ICONshare"></use></svg>
+                                                </div>
+                                                <div class="faqGRIDlistCONTENT faqTXTsub" style="width: 90%;">
+                                                    <p><strong>Apple users,</strong> go to the Crossword Puzzle, tap the Share button then Print. OR, take a screenshot/snippet, then print.</p>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div class="faqGRIDlistcard" style="flex: 5; gap: 5px;">
+                                        <div class="faqGRIDlistCONTENT">
+                                            <p><strong>From your browser,</strong> follow these steps:</p>
+                                        </div>
+                                        <div class="faqGRIDlistcardSub01" style="gap: 10px;">
+                                            <div style="flex: 1;">
+                                                <div class="faqGRIDlistICON">
+                                                    <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="print icon"><use xlink:href="#ICONSprint"></use></svg>
+                                                </div>
+                                                <div class="faqGRIDlistCONTENT faqTXTsub" style="max-width: 90%; text-wrap: initial;">
+                                                    <p><strong>First,</strong> Select the 'Print' icon in the lower right.
+                                                    <i>You can enlarge your page using the magnifier tool in the bottom tool bar.</i></p>
+                                                </div>
+                                            </div>
+                                            <div style="flex: 1;">
+                                                <div class="faqGRIDlistICON">
+                                                    <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="clip icon"><use xlink:href="#ICONSclip"></use></svg>
+                                                </div>
+                                                <div class="faqGRIDlistCONTENT faqTXTsub">
+                                                    <p><strong>Next,</strong> select 'Clip' and then choose and highlight the section of the page you want to clip. Set the print layout to Landscape for best results printing Crosswords.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>    
+                            </div>
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c02print.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c02print.pdf" download="Michigan Online Newspapers FAQ. Printing articles and crossword puzzles" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>Printing Articles and Crossword Puzzle.</span>
+                                    </summary>
+                                        <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/fe8e947b-bc4e-4ec9-8000-7cad66039d46" loading="lazy" title="Synthesia video player - Michigan Online Newspapers - Printing Articles and Crossword Puzzle" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Can I share articles with others?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Yes! There is no limitation to the number of shared pages or articles between subscribers.</strong>  You can share a story or an entire page. Current supported media platforms include Facebook, WhatsApp, Pinterest, Reddit, LinkedIn, X or your personal email or copy the page to your desktop.</p></div>
+                                <div class="faqBODYlist faqTXTsub">
+                                    <div class="faqGRIDlistcontainFlex">
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="share icon"><use xlink:href="#ICONshare"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Story View.</strong></p>
+                                            <p>Select your article then select the &lsquo;Share&rsquo; button and choose one of the supported media platforms listed.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="share icon"><use xlink:href="#ICONshare"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Page View.</strong></p>
+                                            <p>Select your page then select the &lsquo;Share&rsquo; button and choose one of the supported media platforms listed.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>    
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c03share.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c03share.pdf" download="Michigan Online Newspapers FAQ. Sharing articles and pages" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to share articles and pages with others.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/2e8677a5-ab98-4a5d-b8c6-4f1f75303ed9" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to share articles and pages with others" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>           
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How can I search for an article? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>The online newspaper has an archive of past editions.</strong> To find a story, use the &lsquo;Search&rsquo; feature located in the upper right toolbar of the online newspaper.</p></div>
+                                <div class="faqBODYlist faqTXTsub">
+                                    <div class="faqGRIDlistcontainFlex">
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="contents icon"><use xlink:href="#ICONScontents"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Tap Search.</strong></p>
+                                            <p>Find the 'Search' at the top of the screen. If you're on a mobile device, you'll see three bars in the upper right. Click to open.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="search icon"><use xlink:href="#ICONsearch"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>The Search tool will open a dialog box.</strong></p>
+                                            <p>Enter your search term. You can choose 'Most Recent' or 'Most Relevant'. Then, select the time period for the search: All time, Past day, Past week, Past month, or Past year.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" style="opacity:50%" aria-hidden="false" role="graphics-symbol"  aria-label="search icon"><use xlink:href="#ICONsearch"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><i>Articles with your search term will show along with their publication date and time. Click on any story to view it.</i></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>    
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c04search.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c04search.pdf" download="Michigan Online Newspapers FAQ. How to search articles" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to search articles.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/3b7ef873-61e5-4fc5-bce4-f15a798e9e63" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to search articles" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I save an article or page?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Create a library of your favorites.</strong> Click on this button to save a page or article for reference later.</p></div>
+                                <div class="faqBODYlist faqTXTsub">
+                                    <div class="faqGRIDlistcontainFlex">
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="save icon"><use xlink:href="#ICONSsave"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Saving Pages. </strong></p>
+                                            <p>In Page View, click on the &lsquo;Save&rsquo; button to save a page for reference later. The button will be shaded black once the Save is complete. You can access Saved pages or articles in the Saved tab in the upper right toolbar.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" aria-hidden="false" role="graphics-symbol"  aria-label="save icon"><use xlink:href="#ICONSsave"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Saving Stories. </strong></p>
+                                            <p>With the story open, click on the &lsquo;Save&rsquo; button to save the article for later. The button will be shaded black once the Save is complete. You can access Saved pages or articles in the Saved tab in the upper right toolbar.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="faqGRIDlistcontainFlex">
+                                        <div class="faqGRIDlistcard" >
+                                            <div class="faqGRIDlistICON">
+                                                <svg class="faqLOGOdot" style="fill:#939597;" aria-hidden="false" role="graphics-symbol" aria-label="save icon"><use xlink:href="#ICONSsave"></use></svg>
+                                            </div>
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>To remove pages or articles,</strong> click on the &lsquo;Save&rsquo; button again to remove it from your Saved Content.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>    
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c05save.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c05save.pdf" download="Michigan Online Newspapers FAQ. How to save articles" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to save articles.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/a692e636-19d2-470f-a710-6c956217afdb" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to save articles" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I access exclusive content?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"> <strong>The online newspaper features exclusive content that is not available in the printed edition.</strong> Additional content is available in the &lsquo;Supplements&rsquo; and &lsquo;Specials&rsquo; tabs located on the homepage of the online newspaper.</p></div>
+                                <div class="faqBODYlist faqTXTsub">
+                                    <div class="faqGRIDlistcontainFlex">
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Supplements</strong> include The New York Times Book Review and the Weekly TV Best Bets are updated each Sunday and archived for reference. A User Guide is also provided as a resource.</p>
+                                            </div>
+                                        </div>
+                                        <div class="faqGRIDlistcard">
+                                            <div class="faqGRIDlistCONTENT faqTXTsub">
+                                            <p><strong>Specials</strong> feature <span class="faqNOBR">online-exclusive</span> sections on Food, Travel, Home & Garden, and Sports. These sections are archived for reader enjoyment. Watch for exciting seasonal offerings!</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c06exclusive.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/c06exclusive.pdf" download="Michigan Online Newspapers FAQ. How to access exclusive content" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to access exclusive content.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/4ae2b033-78ef-4084-87fb-c2a95a4c2d7d" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to access exclusive content" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Did something change with our format?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer" style="max-width: 800px;"><strong>We occasionally update formats or coverage. </strong>&nbsp; We occasionally update formats or coverage. We&rsquo;re happy to explain what changed.</p> </div> 
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                       
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=Did%20something%20change%20with%20my%20newspaper%20format%3F&body=Please%20explain%20what%20changed%20in%20my%20New%20Jersey%20Newspaper." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Having trouble finding a section?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer" style="max-width: 800px;"><strong>Some content moves or changes over time. </strong>&nbsp; Ask a customer service team member where to find what you're looking for.</p></div>  
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                           
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=Help%20me%20find%20a%20section.&body=I'm%20having%20trouble%20finding%20a%20section%20in%20my%20New%20Jersey%20Newspaper.%20Please%20help." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faqBODYcontainer faqBODYlight faqBODYviolet" id="Account">
+            <nav class="faqBODYnav" aria-label="Section: Account">
+                <div class="faqBODYnavitem navBlue"><a href="#Home">Home</a></div>
+                <div class="faqBODYnavitem navGold"><a href="#Register">How do I register/sign in?</a></div>
+                <div class="faqBODYnavitem navRed"><a href="#Access">How do I access the paper?</a></div>
+                <div class="faqBODYnavitem navGreen"><a href="#Navigate">How do I navigate the paper?</a></div>
+                <div class="faqBODYnavitem navOrange"><a href="#Contacts">How do I get help?</a></div>
+            </nav>
+        <div class="faqBODYwrapper">
+            <div class="faqQUESTIONcontainer">
+                <div>
+                    <h1 class="faqHEADbig"><span class="faqHEADunderline">How do I</span> manage my account?</h1>
+                </div>
+                <div class="faqQUESTIONwrapper">
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I get to myAccount?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Tap from the list below</strong> to go to your Account page.</p></div>
+                                    <div class="faqBODYlist faqTXTsub">
+                                        <div><a href="https://myaccount.nj.com/sl/home" target="_blank" aria-label="myaccount.nj.com/sl">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                            <span><strong>The Star-Ledger.</strong> myaccount.nj.com/sl</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/tt/home" target="_blank" aria-label="myaccount.nj.com/tt">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                            <span><strong>The Times.</strong> myaccount.nj.com/tt</span>
+                                        </a></div>
+                                        <div><a href="https://myaccount.nj.com/sj/home" target="_blank" aria-label="myaccount.nj.com/sj">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                            <span><strong>South Jersey Times.</strong> myaccount.nj.com/sj</span>
+                                        </a></div>
+
+                                    </div>
+                               <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/d01myAccount.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/d01myAccount.pdf" download="Michigan Online Newspapers FAQ. Your myAccount Subscriber Center." rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div> 
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I log in to my online newspaper?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Through the browser,</strong> please ensure you sign in at the top-right corner of the webpage with your subscription email address and password.</p></div>
+                            <div><p class="faqTXTanswer"><strong>Through the App,</strong> click on the menu on the top-right corner to sign in under “Account”.</p></div>
+                               <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a03login.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/a03login.pdf" download="Michigan Online Newspapers FAQ. How to log in" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to Log In.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/11c04132-23c6-4303-8ebf-7dcfbad6f65f" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to Log In" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I reset my password?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Reset your password </strong> by clicking on the “reset password” link on the sign in screen.</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="https://auth0.mlive.com/u/login?state=hKFo2SBsbTRlemd4YzlfSi1HZ3pNeG10T0QzZkxEX1pCamt2MaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDJ0dEk5dEFOYlY4N0N5WjcweU1lTUszQ0FVQndydEFoo2NpZNkgRWV4UDFTNW84ZHBxcExTUlNtb0VsYWNKTjJqdVIzSXE" aria-label="See More" target="_blank"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Sign in.</strong> Tap here to go to the sign in screen.</span></a>          
+                                </div> 
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span></a>          
+                                </div>                         
+                            </div>    
+                            <hr class="faqHR">
+                            <div class="faqEXTRAcontainer">
+                                <div class="faqEXTRApdfbtn">
+                                    <div>
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Instructions icon"><use xlink:href="#ICONinstrux"></use></svg>
+                                        <p class="faqTXTextras"><strong>Instructions. </strong></p>
+                                        <span class="faqEXTRApdflinks">
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/d02reset.pdf" target="_blank">Open.&nbsp;</a>
+                                            <a class="faqTXTextras" href="https://newspaper-faq.s3.us-east-2.amazonaws.com/michigan/d02reset.pdf" download="Michigan Online Newspapers FAQ. How to reset a password" rel="noopener noreferrer" target="_blank">Download.</a>
+                                        </span>
+                                    </div>
+                                </div>
+                                <details class="faqEXTRAvidbtn">
+                                    <summary class="faqTXTextras">
+                                            <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Video icon"><use xlink:href="#ICONvideo"></use></svg>
+                                            <span><strong>Watch. </strong>How to Reset a Password.</span>
+                                    </summary>
+                                    <div style="position: relative; overflow: hidden; padding-top: 56.25%;"><iframe src="https://share.synthesia.io/embeds/videos/58a31f56-6164-4c3f-a559-683a49ead46f" loading="lazy" title="Synthesia video player - Michigan Online Newspapers-How to Reset a Password" allowfullscreen allow="encrypted-media; fullscreen; microphone;" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0; overflow:hidden;"></iframe></div>
+                                </details>   
+                            </div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How do I change my email?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Please call or email Customer Service</strong> and a team member will assist you.</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                         
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=How%20do%20I%20change%20my%20email%3F&body=Help%20me%20change%20the%20email%20I%20use%20to%20access%20my%20New%20Jersey%20Newspaper." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Have a new address, phone number, or email?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>No problem! </strong>&nbsp; Please contact one of our experienced Customer Service team members who will be happy to assist.</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                     
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=How%20do%20I%20update%20my%20information%3F&body=I%20have%20a%20new%20address%2C%20phone%20number%2C%20or%20email.%20Please%20help%20me%20update%20my%20New%20Jersey%20Newspaper%20account%20information." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How can I convert from print to digital?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Please call or email Customer Service</strong>&nbsp; and one of our experienced team members will be happy to assist!</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                         
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=How%20can%20I%20convert%20from%20print%20to%20digital%3F&body=Please%20help%20me%20convert%20from%20print%20to%20the%20New%20Jersey%20Newspaper." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            It looks like my rate went up?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>Rate adjustments do occur annually.</strong>&nbsp; Your subscription dollars fund quality local journalism and offset increased operating costs. As a reminder, your paid subscription includes 24/7 unlimited digital access.</p></div>   
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Don&rsquo;t recognize a charge?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>We can explain or correct any billing issue,</strong>&nbsp; just ask one of our experienced Customer Service team members!</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                          
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=I%20don't%20recognize%20a%20charge.&body=Please%20explain%20or%20correct%20a%20billing%20issue%20with%20my%20New%20Jersey%20Newspaper." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details style="display: none;">
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How can I tip my carrier?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>You may add a tip</strong>&nbsp; when making a one-time or recurring payment online or with a Customer Service team member on the phone.</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                         
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=How%20can%20I%20tip%20my%20carrier%3F&body=Please%20help%20me%20give%20a%20tip%20to%20my%20New%20Jersey%20Newspaper%20carrier." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            How can I sign up for Easy Pay?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox faqRESETaccordian">
+                            <div class="faqTXTanswer"><strong>You can sign up for Easy Pay</strong>&nbsp; at any time online or by phone! </div>
+                            <div class="faqBOXlogofirst">
+                                <div>
+                                    <details class="faqSUBaccordian">
+                                        <summary>
+                                            <span style="margin: 0 !important; padding: 0 !important;">
+                                                <svg class="faqLOGOdot faqInitial" width="30px" height="30px" aria-hidden="true"><use xlink:href="#Clicky"></use></svg>
+                                                <span class="faqTXTsub"><strong>Online.</strong> Visit your myAccount page. Tap here to find yours.</span>
+                                            </span>
+                                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                                        </summary>
+                                        <div class="faqBODYlist faqSUBindent faqTXTsub">
+                                            <div><a href="https://myaccount.nj.com/sl/home" target="_blank" aria-label="myaccount.nj.com/sl">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                                <span><strong>The Star-Ledger.</strong> myaccount.nj.com/sl</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.nj.com/tt/home" target="_blank" aria-label="myaccount.nj.com/tt">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                                <span><strong>The Times.</strong> myaccount.nj.com/tt</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.nj.com/sj/home" target="_blank" aria-label="myaccount.nj.com/sj">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                                <span><strong>South Jersey Times.</strong> myaccount.nj.com/sj</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.mlive.com/gr/home" target="_blank" aria-label="myAccount.mlive.com/gr">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Grand Rapids Press logo"><use xlink:href="#GrandRapidsPressSolid"></use></svg>
+                                                <span><strong>The Grand Rapids Press.</strong> myaccount.mlive.com/gr</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.mlive.com/jp/home" target="_blank" aria-label="myAccount.mlive.com/jp">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Jackson Citizen Patriot logo"><use xlink:href="#JacksonCitizenPatriotSolid"></use></svg>
+                                                <span><strong>Jackson Citizen Patriot.</strong> myaccount.mlive.com/jp</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.mlive.com/kg/home" target="_blank" aria-label="myAccount.mlive.com/kg">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Kalamazoo Gazette logo"><use xlink:href="#KalamazooGazetteSolid"></use></svg>
+                                                <span><strong>Kalamazoo Gazette.</strong> myaccount.mlive.com/kg</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.mlive.com/mc/home" target="_blank" aria-label="myAccount.mlive.com/mc">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Muskegon Chronicle logo"><use xlink:href="#MuskegonChronicleSolid"></use></svg>
+                                                <span><strong>Muskegon Chronicle.</strong> myaccount.mlive.com/mc</span>
+                                            </a></div>
+                                            <div><a href="https://myaccount.mlive.com/sn/home" target="_blank" aria-label="myAccount.mlive.com/sn">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Saginaw News logo"><use xlink:href="#SaginawNewsSolid"></use></svg>
+                                                <span><strong>The Saginaw News.</strong> myaccount.mlive.com/sn</span>
+                                            </a></div>
+                                        </div>
+                                    </details>
+                                </div>
+                                <div>
+                                    <details class="faqSUBaccordian"  style="margin: 0 !important; padding: 0 !important;">
+                                        <summary style="margin: 0 !important; padding: 0 !important;">
+                                            <span style="margin: 0 !important; padding: 0 !important;">
+                                                <svg class="faqLOGOdot faqInitial" width="30px" height="30px" aria-hidden="true"><use xlink:href="#CallSolid"></use></svg>
+                                                <span class="faqTXTsub"><strong>By phone.</strong> Call your customer service department from the list below.</span>
+                                            </span>
+                                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                                        </summary>
+                                        <div class="faqBODYlist faqTXTsub faqSUBindent">
+                                            <div><a href="tel:18887827533" target="_blank" aria-label="Call 1-888-782-7533">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Star-Ledger logo"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                                                <span><strong>The Star-Ledger.</strong> 1-888-782-7533</span>
+                                            </a></div>
+                                            <div><a href="tel:18006933548" target="_blank" aria-label="Call 1-800-693-3548">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Times logo"><use xlink:href="#IconTrentonTimes"></use></svg>
+                                                <span><strong>The Times.</strong> 1-800-693-3548</span>
+                                            </a></div>
+                                            <div><a href="tel:18886860060" target="_blank" aria-label="Call 1-888-686-0060">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="South Jersey Times logo"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                                                <span><strong>South Jersey Times.</strong> 1-888-686-0060</span>
+                                            </a></div>
+                                            <div><a href="tel:6162225411" target="_blank" aria-label="Call (616) 222-5411">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Grand Rapids Press logo"><use xlink:href="#GrandRapidsPressSolid"></use></svg>
+                                                <span><strong>The Grand Rapids Press.</strong> (616) 222-5411</span>
+                                            </a></div>
+                                            <div><a href="tel:5177684830" target="_blank" aria-label="Call (517) 768-4830">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Jackson Citizen Patriot logo"><use xlink:href="#JacksonCitizenPatriotSolid"></use></svg>
+                                                <span><strong>Jackson Citizen Patriot.</strong> (517) 768-4830</span>
+                                            </a></div>
+                                            <div><a href="tel:2693887789" target="_blank" aria-label="Call (269) 388-7789">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Kalamazoo Gazette logo"><use xlink:href="#KalamazooGazetteSolid"></use></svg>
+                                                <span><strong>Kalamazoo Gazette.</strong> (269) 388-7789</span>
+                                            </a></div>
+                                            <div><a href="tel:2317289554" target="_blank" aria-label="Call (231) 728-9554">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Muskegon Chronicle logo"><use xlink:href="#MuskegonChronicleSolid"></use></svg>
+                                                <span><strong>Muskegon Chronicle.</strong> (231) 728-9554</span>
+                                            </a></div>
+                                            <div><a href="tel:9896711202" target="_blank" aria-label="Call (989) 671-1202">
+                                                <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="The Saginaw News logo"><use xlink:href="#SaginawNewsSolid"></use></svg>
+                                                <span><strong>The Saginaw News.</strong> (989) 671-1202</span>
+                                            </a></div>
+                                        </div>
+                                    </details>
+                                </div>
+                                <div>
+                                    <details class="faqSUBaccordian">
+                                        <summary class="faqHOVERemail">
+                                            <a href="mailto:digitalservice@nj.com?subject=Help%20me%20sign%20up%20for%20Easy%20Pay!&body=I'd%20like%20to%20sign%20up%20for%20Easy%20Pay%2C%20save%20money%20and%20save%20the%20hassle%20of%20paying%20my%20monthly%20bill.%0AMy%20name%20is%3A%0AMy%20account%20number%20is%3A%0APlease%20contact%20me%20at%3A" target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;">
+                                                <span>
+                                                    <svg class="faqLOGOdot faqInitial" width="30px" height="30px" aria-hidden="true"><use xlink:href="#EmailSolid"></use></svg>
+                                                    <span class="faqTXTsub"><strong>By email.</strong> Send us a message <span>by tapping this link.</span></span>
+                                                </span>
+                                            </a>
+                                        </summary>
+                                    </details>
+                                </div>
+                            </div>
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Subscription Stop: Thinking about canceling?
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <div><p class="faqTXTanswer"><strong>We'd love to keep you as a customer!</strong>&nbsp; Let us help you review options before making changes. Please contact one of our experienced Customer Service team members who will be happy to assist!</p></div>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="#Contacts" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Customer Service.</strong> Tap here to see contacts.</span>
+                                    </a>          
+                                </div>                           
+                                <div class="faqHOVERemail">
+                                    <a href="mailto:digitalservice@nj.com?subject=I'm%20thinking%20about%20canceling%3F&body=I'm%20thinking%20about%20stopping%20my%20subscription.%20Please%20reach%20out%20to%20me%20for%20assistance." target="_blank" aria-label="Email us at digitalservice@nj.com" style="text-decoration: none;"><svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Email button"><use xlink:href="#EmailSolid"></use></svg>
+                                        <span><strong>By email.</strong> Tap here to send us a message.</span></a>
+                                </div>
+                            </div>    
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faqBODYcontainer faqBODYdark faqBODYorange" id="Contacts">
+            <nav class="faqBODYnav" aria-label="Section: Contacts">
+                <div class="faqBODYnavitem navBlue"><a href="#Home">Home</a></div>
+                <div class="faqBODYnavitem navGold"><a href="#Register">How do I register/sign in?</a></div>
+                <div class="faqBODYnavitem navRed"><a href="#Access">How do I access the paper?</a></div>
+                <div class="faqBODYnavitem navGreen"><a href="#Navigate">How do I navigate the paper?</a></div>
+                <div class="faqBODYnavitem navViolet"><a href="#Account">How do I manage my account?</a></div>
+            </nav>
+        <div class="faqBODYwrapper">
+            <div class="faqQUESTIONcontainer">
+                <div>
+                    <h1 class="faqHEADbig"><span class="faqHEADunderline">How do I</span> get help?</h1>
+                </div>
+
+                <div class="faqGRIDcontactContainer">
+                    <div class="faqGRIDcontactcard">
+                        <div class="faqCONTACTicon">
+                            <svg width="50px" height="50px" aria-hidden="true"><use xlink:href="#IconNewarkStarLedger"></use></svg>
+                        </div>
+                        <div class="faqCONTACTtext">
+                            <div class="faqCONTACTheader">
+                                <div class="faqCONTACThead">The Star-Ledger</div>
+                                <div class="faqCONTACTurl"><a href="https://reader.sl.nj.com"><p>reader.sl.nj.com</p></a></div>
+                            </div>
+                            <div class="faqCONTACTaddress">
+                                <div>485 Route 1S Bldg. E,</div>
+                                <div>Suite 300</div>
+                                <div><span class="faqNOBR">Iselin,</span> NJ</div>
+                                <div>08830-3009.</div>
+                            </div>
+                            <div class="faqCONTACTlinks">
+                                <div><a href="https://myaccount.nj.com/sl/home" target="_blank" aria-label="myaccount.nj.com/sl/home"><svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="myaccount icon"><use xlink:href="#Clicky"></use></svg><p>myaccount.nj.com/sl</p></a></div>
+                                <div><a href="tel:18887827533" target="_blank" aria-label="Call 1-888-782-7533"><svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="call icon"><use xlink:href="#CallSolid"></use></svg><p>1-888-782-7533</p></a></div>
+                                <div><a href="mailto:digitalservice@nj.com?subject=The%20Ann%20Arbor%20News%20Customer%20Service" target="_blank" aria-label="digitalservice@nj.com"><svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="email icon"><use xlink:href="#EmailSolid"></use></svg><p>digitalservice@nj.com</p></a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faqGRIDcontactcard">
+                        <div class="faqCONTACTicon">
+                            <svg width="50px" height="50px" aria-hidden="true"><use xlink:href="#IconTrentonTimes"></use></svg>
+                        </div>
+                        <div class="faqCONTACTtext">
+                            <div class="faqCONTACTheader">
+                                <div class="faqCONTACThead">The Times</div>
+                                <div class="faqCONTACTurl"><a href="https://reader.tt.nj.com "><p>reader.tt.nj.com </p></a></div>
+                            </div>
+                            <div class="faqCONTACTaddress">
+                                <div>485 Route 1S Bldg. E,</div>
+                                <div>Suite 300</div>
+                                <div><span class="faqNOBR">Iselin,</span> NJ</div>
+                                <div>08830-3009.</div>
+                            </div>
+                            <div class="faqCONTACTlinks">
+                                <div><a href="https://myaccount.nj.com/tt/home" target="_blank" aria-label="myaccount.nj.com/tt/home"><svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="myaccount icon"><use xlink:href="#Clicky"></use></svg>
+                                    <p>myaccount.nj.com/tt</p>
+                                </a></div>
+                                <div><a href="tel:18006933548" target="_blank" aria-label="Call 1-800-693-3548">
+                                    <svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="call icon"><use xlink:href="#CallSolid"></use></svg>
+                                    <p>1-800-693-3548</p>
+                                </a></div>
+                                <div><a href="mailto:digitalservice@nj.com?subject=The%20Bay%20City%20Times%20Customer%20Service" target="_blank" aria-label="digitalservice@nj.com">
+                                    <svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="email icon"><use xlink:href="#EmailSolid"></use></svg>
+                                    <p>digitalservice@nj.com</p>
+                                </a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faqGRIDcontactcard">
+                        <div class="faqCONTACTicon">
+                            <svg width="50px" height="50px" aria-hidden="true"><use xlink:href="#IconSouthJerseyTimes"></use></svg>
+                        </div>
+                        <div class="faqCONTACTtext">
+                            <div class="faqCONTACTheader">
+                                <div class="faqCONTACThead">South Jersey Times</div>
+                                <div class="faqCONTACTurl"><a href="https://reader.sj.nj.com"><p>reader.sj.nj.com</p></a></div>
+                            </div>
+                            <div class="faqCONTACTaddress">
+                                <div>161 Bridgeton Pike</div>
+                                <div><span class="faqNOBR">Mullica Hill,</span> NJ</div>
+                                <div>48502.</div>
+                            </div>
+                            <div class="faqCONTACTlinks">
+                                <div><a href="https://myaccount.nj.com/sj/home" target="_blank" aria-label="myaccount.nj.com/sj/home">
+                                    <svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="myaccount icon"><use xlink:href="#Clicky"></use></svg>
+                                    <p>myaccount.nj.com/sj</p>
+                                </a></div>
+                                <div><a href="tel:18886860060" target="_blank" aria-label="Call 1-888-686-0060">
+                                    <svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="call icon"><use xlink:href="#CallSolid"></use></svg>
+                                    <p>1-888-686-0060</p>
+                                </a></div>
+                                <div><a href="mailto:digitalservice@nj.com?subject=The%20Flint%20Journal%20Customer%20Service" target="_blank" aria-label="digitalservice@nj.com">
+                                    <svg width="20px" height="20px" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="email icon"><use xlink:href="#EmailSolid"></use></svg>
+                                    <p>digitalservice@nj.com</p>
+                                </a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faqQUESTIONwrapper">
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Waiting on a reply? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <p class="faqTXTanswer"><strong>Our goal is to respond to our customers within 24-48 hours.</strong> However, some requests may require additional review. We&rsquo;ll follow up as soon as possible.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary class="faqTXTquestion faqQUESTIONmain">
+                            Want to contact our newsrooms? 
+                            <svg class="faqTOGGLEicon" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Toggle"><use xlink:href="#faqCaret"></use></svg>
+                        </summary>
+                        <div class="faqANSWERbox">
+                            <p class="faqTXTanswer"><strong>Have a tip to share? </strong> Our newsrooms are always eager to hear from you.</p>
+                            <hr class="faqHR">
+                            <div class="faqTXTanswer faqBOXcontactus">
+                                <div class="faqHOVERcustserv">
+                                    <a href="https://www.mlive.com/mlive_contacts/page/newsrooms.html" target="_blank" aria-label="See More"> 
+                                        <svg class="faqLOGOdot" aria-hidden="false" tabindex="0" role="graphics-symbol" aria-label="Tap button"><use xlink:href="#Clicky"></use></svg>
+                                        <span><strong>Newsrooms.</strong> Tap here to find newsroom contacts.</span></a>          
+                                </div>                       
+                            </div>  
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>
